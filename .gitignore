@@ -1,0 +1,21 @@
+# KiCad local state, locks and recovery files
+*.kicad_prl
+*.lck
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+_autosave-*
+~*
+_fp-info-cache
+fp-info-cache
+*-backups/
+.history/
+
+# Syncthing conflicts
+*.sync-conflict-*
+.syncthing.*.tmp
+
+# Generated BOM and manufacturing exports
+/bom/ibom.html
+/test.csv
+/test.kicad_pcb.zip
